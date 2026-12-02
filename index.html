@@ -2,11 +2,12 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Демонстрационный сайт психолога и гештальт-терапевта Юлии Романюты. Индивидуальные встречи и терапевтические группы.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#302529">
   <title>Юлия Романюта — психолог и гештальт-терапевт</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/lenis/lenis.css">
   <link rel="stylesheet" href="styles.css">
   <script src="assets/lenis/lenis.min.js" defer></script>
@@ -20,7 +21,7 @@
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Меню">
         <span class="menu-lines" aria-hidden="true"></span><span>Меню</span>
       </button>
-      <nav id="navigation" aria-label="Навигация">
+      <nav id="navigation" aria-label="Навигация" data-lenis-prevent>
         <a href="#requests">Запросы</a>
         <a href="#approach">Как работаю</a>
         <a href="#about">Обо мне</a>
@@ -138,7 +139,7 @@
   <footer class="footer wrap"><span>Юлия Романюта</span><p>Демонстрационный концепт обновления сайта</p></footer>
 
   <dialog class="booking" id="booking" aria-labelledby="booking-title" aria-describedby="booking-description" data-lenis-prevent>
-    <button class="dialog-close" type="button" aria-label="Закрыть окно записи">×</button>
+    <div class="dialog-toolbar"><button class="dialog-close" type="button" aria-label="Закрыть окно записи">×</button></div>
     <h2 id="booking-title">Договориться<br>о встрече</h2>
     <p id="booking-description">Выберите формат. Продолжим в Telegram, где можно обсудить удобное время и условия.</p>
     <fieldset class="booking-options">

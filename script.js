@@ -1,4 +1,5 @@
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const mouseInput = matchMedia('(hover: hover) and (pointer: fine)');
 const menu = document.querySelector('#navigation');
 const menuToggle = document.querySelector('.menu-toggle');
 const header = document.querySelector('#header');
@@ -8,7 +9,7 @@ const telegram = document.querySelector('#booking-telegram');
 let bookingTrigger;
 let smoothScroll = null;
 function configureScroll() {
-  if (reducedMotion.matches || typeof Lenis === 'undefined') {
+  if (reducedMotion.matches || !mouseInput.matches || typeof Lenis === 'undefined') {
     smoothScroll?.destroy();
     smoothScroll = null;
   } else if (!smoothScroll) {
@@ -23,6 +24,7 @@ function configureScroll() {
   }
 }
 reducedMotion.addEventListener('change', configureScroll);
+mouseInput.addEventListener('change', configureScroll);
 configureScroll();
 let scrollFrame = null;
 function updateScene() {
@@ -44,6 +46,9 @@ function setMenu(open) {
   menuToggle.setAttribute('aria-expanded', String(open));
 }
 menuToggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!header.contains(event.target) && menu.classList.contains('open')) setMenu(false);
+});
 header.addEventListener('keydown', event => {
   if (event.key === 'Escape' && menu.classList.contains('open')) {
     setMenu(false);
