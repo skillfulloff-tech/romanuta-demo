@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Демонстрационный сайт психолога и гештальт-терапевта Юлии Романюты. Индивидуальные встречи и терапевтические группы.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#302529">
+  <title>Юлия Романюта — психолог и гештальт-терапевт</title>
+  <link rel="stylesheet" href="assets/lenis/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/lenis/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="Юлия Романюта — начало страницы"><span>Юлия Романюта</span><small>Психолог · Гештальт-терапевт</small></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Меню">
+        <span class="menu-lines" aria-hidden="true"></span><span>Меню</span>
+      </button>
+      <nav id="navigation" aria-label="Навигация">
+        <a href="#requests">Запросы</a>
+        <a href="#approach">Как работаю</a>
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Группы и курс</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="header-booking" data-booking type="button">Записаться <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-portrait">
+        <img src="assets/yulia-romanuta.jpg" width="1280" height="1256" alt="Юлия Романюта, психолог и гештальт-терапевт" fetchpriority="high">
+      </div>
+      <div class="hero-content">
+        <p class="hero-description">Помогаю взрослым разбираться в себе,<br class="desktop-break"> отношениях и переменах в жизни.</p>
+        <h1 id="hero-title"><span>Юлия</span> <span>Романюта</span></h1>
+      </div>
+      <div class="hero-bottom">
+        <span>Индивидуальные встречи</span>
+        <span>Онлайн / Москва</span>
+        <button data-booking type="button">Выбрать формат <span aria-hidden="true">↗</span></button>
+        <a href="https://t.me/yulya_romanuta" target="_blank" rel="noopener noreferrer">Написать Юлии <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="requests section wrap" id="requests" aria-labelledby="requests-title">
+      <div class="section-intro">
+        <h2 id="requests-title" data-reveal>Разобраться<br>в себе.<br><span>Услышать себя.</span></h2>
+        <p>Иногда привычные способы справляться перестают помогать. На встречах можно исследовать то, что происходит с вами сейчас.</p>
+      </div>
+      <div class="request-list">
+        <details open data-reveal>
+          <summary><span>Кризисные периоды</span><span class="detail-symbol" aria-hidden="true"></span></summary>
+          <p>Когда события выбивают из колеи и важно вернуть ощущение опоры, понять свои чувства и потребности.</p>
+        </details>
+        <details data-reveal>
+          <summary><span>Отношения и перемены</span><span class="detail-symbol" aria-hidden="true"></span></summary>
+          <p>Когда хочется изменений в отношениях, самоощущении, жизни или деятельности и трудно понять, с чего начать.</p>
+        </details>
+        <details data-reveal>
+          <summary><span>Отношение к деньгам</span><span class="detail-symbol" aria-hidden="true"></span></summary>
+          <p>Исследуем привычки и чувства, связанные с получением, сохранением и расходованием денег.</p>
+        </details>
+        <details data-reveal>
+          <summary><span>Поддержка родителей детей с ОВЗ</span><span class="detail-symbol" aria-hidden="true"></span></summary>
+          <p>Место для чувств и переживаний родителей детей с ограниченными возможностями здоровья.</p>
+        </details>
+      </div>
+      <a class="source-link" href="https://gestalt.ru/author/yuliya-masko-mail-ru/" target="_blank" rel="noopener noreferrer">Профессиональный профиль на gestalt.ru <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="approach section" id="approach" aria-labelledby="approach-title">
+      <div class="wrap">
+        <div class="approach-heading" data-reveal>
+          <h2 id="approach-title">Как проходит<br>работа</h2>
+          <div><p>В гештальт-подходе мы обращаем внимание на чувства, потребности и то, как вы строите отношения с собой и другими.</p><p>Вы знаете свою жизнь. Я помогаю исследовать происходящее и замечать возможные изменения.</p></div>
+        </div>
+        <div class="formats">
+          <article data-reveal><h3>Индивидуально</h3><p>Встречи онлайн или очно в Москве. Начать можно с сообщения о том, что сейчас для вас важно.</p><button class="text-button light-link" type="button" data-booking="online">Обсудить встречу <span aria-hidden="true">↗</span></button></article>
+          <article data-reveal><h3>В группе</h3><p>Возможность исследовать себя в контакте с другими людьми и знакомиться с разным опытом.</p><a class="light-link" href="#groups">О терапевтических группах <span aria-hidden="true">↗</span></a></article>
+        </div>
+        <p class="format-note">Стоимость, длительность и время встреч обсудим при записи.</p>
+      </div>
+    </section>
+
+    <section class="about section wrap" id="about" aria-labelledby="about-title">
+      <div class="about-photo" data-reveal>
+        <img src="assets/yulia-romanuta.jpg" width="1280" height="1256" loading="lazy" alt="Портрет Юлии Романюты у окна">
+      </div>
+      <div class="about-copy">
+        <h2 id="about-title" data-reveal>Личное<br>знакомство</h2>
+        <p>Я Юлия, психолог и сертифицированный гештальт-терапевт. Работаю со взрослыми в индивидуальном и групповом форматах.</p>
+        <p>Веду частную практику и работаю под супервизией. В профессиональном опыте — терапевтические группы для студентов-психологов и участие в гештальт-интенсивах.</p>
+        <details class="education">
+          <summary>Образование и подготовка <span class="detail-symbol" aria-hidden="true"></span></summary>
+          <ul>
+            <li>Подготовка психолога-консультанта в Международном институте гештальт-анализа и супервизии.</li>
+            <li>Первая и вторая ступени обучения гештальт-терапии.</li>
+            <li>Специализация по групповой терапии в гештальт-подходе, МИГАС.</li>
+            <li>Психиатрия для психологов и психоаналитическая диагностика по Нэнси Мак-Вильямс, МГИ.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <div class="projects" id="projects">
+      <section class="group-section section wrap" id="groups" aria-labelledby="groups-title">
+        <div class="group-copy">
+          <h2 id="groups-title" data-reveal>В контакте<br>с другими</h2>
+          <h3>Женская терапевтическая группа</h3>
+          <p>Кризис середины жизни может затрагивать отношения, работу, восприятие своего тела и значимости. В группе можно говорить об этих изменениях и узнавать себя в контакте с другими.</p>
+          <a class="source-link" href="https://gruppy-psy.ru/online/zhenskaya-gruppa-krizis-serediny-zhizni/" target="_blank" rel="noopener noreferrer">Прочитать описание группы <span aria-hidden="true">↗</span></a>
+          <button class="text-button" type="button" data-booking="group">Уточнить набор у Юлии <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+      <section class="course section" id="course" aria-labelledby="course-title">
+        <div class="wrap course-grid">
+          <h2 id="course-title" data-reveal>Психология<br>денег</h2>
+          <div><p>Авторский онлайн-курс Юлии об отношениях с деньгами — семейных установках, личных смыслах и чувствах, которые возникают рядом с ними.</p><p class="course-secondary">Программа опубликована на отдельном сайте. Актуальность набора и условия участия можно уточнить у Юлии.</p><a class="button button-dark" href="https://psihologiadeneg.tb.ru/" target="_blank" rel="noopener noreferrer">Посмотреть программу <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="contact section wrap" id="contacts" aria-labelledby="contact-title">
+      <div data-reveal><h2 id="contact-title">Начать можно<br>с разговора</h2><p>Напишите Юлии, чтобы обсудить запрос,<br class="desktop-break"> формат и возможность встречи.</p></div>
+      <div class="contact-actions">
+        <a class="button button-dark" href="https://t.me/yulya_romanuta" target="_blank" rel="noopener noreferrer">Написать Юлии в Telegram <span aria-hidden="true">↗</span></a>
+        <button class="text-button" data-booking type="button">Выбрать формат встречи</button>
+        <a class="source-link" href="https://wa.me/79115721099" target="_blank" rel="noopener noreferrer">Связаться в WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>Юлия Романюта</span><p>Демонстрационный концепт обновления сайта</p></footer>
+
+  <dialog class="booking" id="booking" aria-labelledby="booking-title" aria-describedby="booking-description" data-lenis-prevent>
+    <button class="dialog-close" type="button" aria-label="Закрыть окно записи">×</button>
+    <h2 id="booking-title">Договориться<br>о встрече</h2>
+    <p id="booking-description">Выберите формат. Продолжим в Telegram, где можно обсудить удобное время и условия.</p>
+    <fieldset class="booking-options">
+      <legend>Формат встречи</legend>
+      <label><input type="radio" name="format" value="online" checked><span>Индивидуально онлайн</span></label>
+      <label><input type="radio" name="format" value="moscow"><span>Очно в Москве</span></label>
+      <label><input type="radio" name="format" value="group"><span>Терапевтическая группа</span></label>
+    </fieldset>
+    <a class="button button-dark" id="booking-telegram" href="https://t.me/yulya_romanuta" target="_blank" rel="noopener noreferrer">Продолжить в Telegram <span aria-hidden="true">↗</span></a>
+    <p class="booking-note">Сообщение откроется как черновик. Отправьте его, когда будете готовы. Время встречи подтвердит Юлия.</p>
+    <a class="source-link" href="https://wa.me/79115721099" target="_blank" rel="noopener noreferrer">Или связаться в WhatsApp <span aria-hidden="true">↗</span></a>
+  </dialog>
+</body>
+</html>
